@@ -1,0 +1,18 @@
+# Sekrety
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Surowe wyniki pomiarów
+results/*.json
+
+# Edytor i system
+.vscode/
+Thumbs.db
