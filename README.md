@@ -1,6 +1,6 @@
 # AI Engineer Journey
 
-24-week path from senior PHP/Laravel developer (15 years) to AI Engineer.
+24-week path training to become an AI engineer, using AI to facilitate the learning process.
 2–3 hours a day, every module ends with a working project in this repo.
 
 ## Modules
