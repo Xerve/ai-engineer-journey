@@ -10,6 +10,7 @@ class Answer(BaseModel):
     text: str
     latency_ms: int = Field(ge=0)
     cost_usd: float | None = None  # None = darmowy albo nieznany koszt
+    tokens: int = 0
 
 
 class Provider(Protocol):
@@ -32,14 +33,14 @@ class FakeProvider:
 
 async def main() -> None:
     providers: list[Provider] = [
-        FakeProvider("szybki", 0.5),
-        FakeProvider("wolny", 2.0),
+        FakeProvider("szybki", 1.0),
+        FakeProvider("wolny", 3.0),
     ]
     start = time.perf_counter()
     answers = await asyncio.gather(*(p.ask("Co to token?") for p in providers))
     total = time.perf_counter() - start
     for a in answers:
-        print(f"{a.model:>8} | {a.latency_ms:>5} ms | {a.text}")
+        print(f"{a.model:>8} | {a.latency_ms:>5} ms | {a.tokens} | {a.text}")
     print(f"Razem: {total:.2f} s")
 
 
