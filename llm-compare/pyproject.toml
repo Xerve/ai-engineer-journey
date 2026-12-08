@@ -1,5 +1,5 @@
 [project]
-name = "week-01-llm-compare"
+name = "llm-compare"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.scripts]
-week-01-llm-compare = "week_01_llm_compare:main"
+llm-compare = "llm_compare:main"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
