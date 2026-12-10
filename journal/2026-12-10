@@ -7,48 +7,61 @@ Po dodaniu czwartego dostawcy musimy podać nazwę modelu. W env. mamy tylko jed
 
 Wyniki:
 
-uv run llm-compare "Wyjaśnij w 2 zdaniach, czym jest rekurencja." --repeat 3
-Rozgrzewka: ollama (qwen3.5:4b)...
-Runda 1/3...
-Runda 2/3...
-Runda 3/3...
-
 Pytanie: Wyjaśnij w 2 zdaniach, czym jest rekurencja.
 Temperatura: 0.0, rund: 3
 
-Runda | Dostawca | Model            | Czas ms | Tokeny we/wy | Koszt     | Odpowiedź                                                      
-------+----------+------------------+---------+--------------+-----------+----------------------------------------------------------------
-1     | openai   | gpt-6-luna       | 2618    | 24 / 57      | $0.000031 | Rekurencja to sposób rozwiązywania problemu, w którym funkcj...
-1     | gemini   | gemini-3.5-flash | 3579    | 17 / 67      | $0.000629 | Rekurencja to metoda rozwiązywania problemów, polegająca na ...
-1     | ollama   | qwen3.5:4b       | 1370    | 30 / 84      | $0.000000 | Rekurencja to metoda programowania, w której funkcja rozwiąz...
-2     | openai   | gpt-6-luna       | 1864    | 24 / 64      | $0.000034 | Rekurencja to sposób rozwiązywania problemu, w którym funkcj...
-2     | gemini   | gemini-3.5-flash | 2677    | 17 / 69      | $0.000647 | Rekurencja to metoda rozwiązywania problemów, w której funkc...
-2     | ollama   | qwen3.5:4b       | 1314    | 30 / 84      | $0.000000 | Rekurencja to metoda programowania, w której funkcja rozwiąz...
-3     | openai   | gpt-6-luna       | 1644    | 24 / 62      | $0.000033 | Rekurencja to sposób rozwiązywania problemu przez sprowadzen...
-3     | gemini   | gemini-3.5-flash | 2663    | 17 / 55      | $0.000521 | Rekurencja to technika, w której funkcja wywołuje samą siebi...
-3     | ollama   | qwen3.5:4b       | 1105    | 30 / 84      | $0.000000 | Rekurencja to metoda programowania, w której funkcja rozwiąz...
+Runda | Dostawca             | Model            | Czas ms | Tokeny we/wy | Koszt     | Odpowiedź                                                       | Znaki odpowiedzi
+------+----------------------+------------------+---------+--------------+-----------+-----------------------------------------------------------------+-----------------
+1     | openai               | gpt-6-luna       | 1731    | 24 / 57      | $0.000031 | Rekurencja to sposób rozwiązywania problemu, w którym funkcj... | 123             
+1     | gemini               | gemini-3.5-flash | 3812    | 17 / 68      | $0.000638 | Rekurencja to metoda stosowana głównie w programowaniu i mat... | 123             
+1     | ollama               | qwen3.5:4b       | 10474   | 30 / 84      | $0.000000 | Rekurencja to metoda programowania, w której funkcja rozwiąz... | 123             
+1     | ollama kolejny model | qwen3.5:4b       | 11570   | 30 / 84      | $0.000000 | Rekurencja to metoda programowania, w której funkcja rozwiąz... | 123             
+2     | openai               | gpt-6-luna       | 1601    | 24 / 61      | $0.000033 | Rekurencja to sposób definiowania funkcji lub rozwiązywania ... | 123             
+2     | gemini               | gemini-3.5-flash | 5007    | 17 / 78      | $0.000727 | Rekurencja to technika w programowaniu i matematyce, w które... | 123             
+2     | ollama               | qwen3.5:4b       | 2225    | 30 / 84      | $0.000000 | Rekurencja to metoda programowania, w której funkcja rozwiąz... | 123             
+2     | ollama kolejny model | qwen3.5:4b       | 1132    | 30 / 84      | $0.000000 | Rekurencja to metoda programowania, w której funkcja rozwiąz... | 123             
+3     | openai               | gpt-6-luna       | 1054    | 24 / 57      | $0.000031 | Rekurencja to sposób rozwiązywania problemu, w którym funkcj... | 123             
+3     | gemini               | gemini-3.5-flash | 5219    | 17 / 67      | $0.000629 | Rekurencja to technika w programowaniu i matematyce, w które... | 123             
+3     | ollama               | qwen3.5:4b       | 1347    | 30 / 84      | $0.000000 | Rekurencja to metoda programowania, w której funkcja rozwiąz... | 123             
+3     | ollama kolejny model | qwen3.5:4b       | 2496    | 30 / 84      | $0.000000 | Rekurencja to metoda programowania, w której funkcja rozwiąz... | 123             
 
 Podsumowanie:
-Dostawca | Model            | OK  | Mediana ms | Suma kosztu
----------+------------------+-----+------------+------------
-openai   | gpt-6-luna       | 3/3 | 1864       | $0.000099  
-gemini   | gemini-3.5-flash | 3/3 | 2677       | $0.001796  
-ollama   | qwen3.5:4b       | 3/3 | 1314       | $0.000000  
+Dostawca             | Model            | OK  | Mediana ms | Suma kosztu
+---------------------+------------------+-----+------------+------------
+openai               | gpt-6-luna       | 3/3 | 1601       | $0.000095  
+gemini               | gemini-3.5-flash | 3/3 | 5007       | $0.001994  
+ollama               | qwen3.5:4b       | 3/3 | 2225       | $0.000000  
+ollama kolejny model | qwen3.5:4b       | 3/3 | 2496       | $0.000000  
 
 
 
 
 Pytania kontrolne
 1.  Dlaczego do Ollamy i Gemini używasz biblioteki openai? Czego ten wybór cię pozbawia (pomyśl o funkcjach specyficznych dla Gemini)?
-Biblioteki OpenAI ma zestaw metod, które bez problemu mogę użyć do Ollamy oraz Gemini. Bez sensu do każdego dostawcy ładować kolejną bibliotekę. Ten wybór pozbawia mnie tego, że w razie zmiany łączenia się z dostawcą zamiast aktualizacji paczki będę musiał przerabiać kod.
+Biblioteki OpenAI ma zestaw metod, które bez problemu mogę użyć do Ollamy oraz Gemini. 
+Tracę funkcje specyficzne dla danego dostawcy. W gemini jest to np. grounding, natywne ustawienia bezpieczeństowa zaś w ollamie keep_alive lub num_ctx. 
+Każdy dostawca może posiadać inne dodatkowe funkcje, z których mogę nie skorzystać.
 
 2.  Pokaż w kodzie miejsce, gdzie błąd jednego modelu nie zabija pozostałych. Jak to wygląda w porównaniu z Http::pool() w Laravelu?
-
+- Linia 110 w providers.py try/exceprt wyłapuje wyjątki i dzięki temu  gather dostaje zawsze prawidłowe obiekty
+- nie wiem jak to wygląda w Http::pool() w Laravelu ponieważ nie korzystałem z tej metody.
 
 3.  Pierwsze wywołanie Ollamy trwało 12 s, kolejne 1,5 s. Skąd różnica i którą liczbę pokazujesz w README?
-Ollama musi najpierw zostać załadowana z dysku do RAM dlatego pierwsze jej wywołanie trwa dłużej.
+Ollama musi najpierw załadować model z dysku do RAM dlatego pierwsze jej wywołanie trwa dłużej.
+Załadowanie modelu do RAM to około 10.5s. Dlatego podaje się medianę w podsumowaniu.
+Aby tego uniknąć i mieć dokładniejsze wyniki stosujemy tzw. rozgrzewkę dla modelu Ollamy.
+
 
 4.  Policz ręcznie koszt wywołania gpt-6-luna z 40 tokenami wejścia i 600 wyjścia. Zgadza się z tym, co wypisał skrypt?
+Liczenie ręczne GPT-6-Luna:
+Razem  0,000304$
 
+uv run python -c "from llm_compare.config import PROVIDERS; from llm_compare.providers import calculate_cost; print(calculate_cost(40, 600, PROVIDERS[0]))"
+Skrypt GPT-6-Luna: 
+0.000304$
+
+Zgadza się, wyniki skryptu zaokrągliłem do góry do 6 miejsc po przecinku.
 
 5.  Gdzie leży klucz API od chwili uruchomienia do zakończenia skryptu? Co trafia do results/*.json, a co nie powinno?
+- klucz jest ładowany(load_dotenv()) z pliku .env do zmiennych środowiskowych(os.environ)
+- do results/*.json trafiaja wyniki z odpytywania dostawców. Nie powinny tam się znaleźc żadne dane wrażliwe jak i zawartośc pliku .env

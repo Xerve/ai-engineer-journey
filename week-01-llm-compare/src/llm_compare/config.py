@@ -122,7 +122,7 @@ PROVIDERS: list[ProviderConfig] = [
         price_input_per_1m=0.0,
         price_output_per_1m=0.0,
         price_checked_on=PRICES_CHECKED_ON,
-        needs_warmup=True,
+        # needs_warmup=True,
         # Ollama przyjmuje reasoning_effort w /v1 i zamienia "none" na
         # wyłączenie myślenia (think=false) dla modeli, które to obsługują.
         # Wyjątki: GPT-OSS nie wyłącza myślenia, więc Ollama zamienia "none"
@@ -142,7 +142,7 @@ PROVIDERS: list[ProviderConfig] = [
         price_input_per_1m=0.0,
         price_output_per_1m=0.0,
         price_checked_on=PRICES_CHECKED_ON,
-        needs_warmup=True,
+        # needs_warmup=True,
         # Ollama przyjmuje reasoning_effort w /v1 i zamienia "none" na
         # wyłączenie myślenia (think=false) dla modeli, które to obsługują.
         # Wyjątki: GPT-OSS nie wyłącza myślenia, więc Ollama zamienia "none"
