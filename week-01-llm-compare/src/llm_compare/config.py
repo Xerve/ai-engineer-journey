@@ -122,27 +122,7 @@ PROVIDERS: list[ProviderConfig] = [
         price_input_per_1m=0.0,
         price_output_per_1m=0.0,
         price_checked_on=PRICES_CHECKED_ON,
-        # needs_warmup=True,
-        # Ollama przyjmuje reasoning_effort w /v1 i zamienia "none" na
-        # wyłączenie myślenia (think=false) dla modeli, które to obsługują.
-        # Wyjątki: GPT-OSS nie wyłącza myślenia, więc Ollama zamienia "none"
-        # na "low". Dokumentacja nie mówi, co się dzieje przy modelu bez
-        # myślenia - jeśli w polu error pojawi się błąd o "thinking",
-        # ustaw tu None. Wartości dla modelu: ollama show <model> albo /api/show.
-        reasoning_effort="none",
-    ),
-    ProviderConfig(
-        name="ollama kolejny model",
-        base_url="http://localhost:11434/v1",
-        # Drugi argument getenv to wartość domyślna (jak env('X', '')).
-        # Pusty model = providers.py zgłosi błąd "Brak OLLAMA_MODEL w .env".
-        model=os.getenv("OLLAMA_MODEL", ""),
-        api_key_env=None,
-        placeholder_api_key="ollama",
-        price_input_per_1m=0.0,
-        price_output_per_1m=0.0,
-        price_checked_on=PRICES_CHECKED_ON,
-        # needs_warmup=True,
+        needs_warmup=True,
         # Ollama przyjmuje reasoning_effort w /v1 i zamienia "none" na
         # wyłączenie myślenia (think=false) dla modeli, które to obsługują.
         # Wyjątki: GPT-OSS nie wyłącza myślenia, więc Ollama zamienia "none"
