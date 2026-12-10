@@ -11,7 +11,7 @@ __pycache__/
 .ruff_cache/
 
 # Surowe wyniki pomiarów
-results/*.json
+**/results/*.json
 
 # Edytor i system
 .vscode/

@@ -1,7 +1,7 @@
 [project]
 name = "llm-compare"
 version = "0.1.0"
-description = "Add your description here"
+description = "Script to compare three LLMs. Free - Geminie, paid API - Open AI and local - Ollama  qwen3.5:4b"
 readme = "README.md"
 authors = [
     { name = "Daniel P", email = "43813500+Xerve@users.noreply.github.com" }
