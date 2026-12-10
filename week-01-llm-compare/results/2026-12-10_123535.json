@@ -1,0 +1,112 @@
+{
+  "question": "Wyjaśnij w 2 zdaniach, czym jest rekurencja.",
+  "temperature": 0.0,
+  "created_at": "2026-12-10T12:35:35.982211",
+  "rounds": [
+    [
+      {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "none",
+        "answer": "Rekurencja to sposób rozwiązywania problemu, w którym funkcja wywołuje samą siebie dla mniejszych lub prostszych danych. Musi mieć warunek zakończenia, aby wywołania nie trwały bez końca.",
+        "latency_ms": 2618.3285999577492,
+        "input_tokens": 24,
+        "output_tokens": 57,
+        "cost_usd": 0.0000309,
+        "error": null
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "low",
+        "answer": "Rekurencja to metoda rozwiązywania problemów, polegająca na tym, że funkcja lub algorytm wywołuje sam siebie. Proces ten powtarza się dla coraz mniejszych danych, aż do osiągnięcia tzw. warunku stopu, który przerywa pętlę wywołań.",
+        "latency_ms": 3578.5888999234885,
+        "input_tokens": 17,
+        "output_tokens": 67,
+        "cost_usd": 0.0006285,
+        "error": null
+      },
+      {
+        "provider": "ollama",
+        "model": "qwen3.5:4b",
+        "reasoning_effort": "none",
+        "answer": "Rekurencja to metoda programowania, w której funkcja rozwiązuje zadanie poprzez wywołanie samego siebie z mniejszą lub uproszczoną wersją problemu. Proces ten kontynuuje się dopóki nie zostanie osiągnięte stan bazowy, czyli sytuacja, w której funkcja przestaje się wywoływać i zwraca wynik końcowy.",
+        "latency_ms": 1370.383400004357,
+        "input_tokens": 30,
+        "output_tokens": 84,
+        "cost_usd": 0.0,
+        "error": null
+      }
+    ],
+    [
+      {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "none",
+        "answer": "Rekurencja to sposób rozwiązywania problemu, w którym funkcja wywołuje samą siebie dla mniejszych lub prostszych danych. Musi mieć warunek zakończenia, zwany przypadkiem bazowym, aby wywołania nie trwały bez końca.",
+        "latency_ms": 1863.8057000935078,
+        "input_tokens": 24,
+        "output_tokens": 64,
+        "cost_usd": 0.000034399999999999996,
+        "error": null
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "low",
+        "answer": "Rekurencja to metoda rozwiązywania problemów, w której funkcja wywołuje samą siebie do rozwiązania mniejszego fragmentu tego samego zadania. Proces ten powtarza się aż do osiągnięcia tzw. warunku stopu, który przerywa dalsze wywołania i pozwala zwrócić ostateczny wynik.",
+        "latency_ms": 2677.1752000786364,
+        "input_tokens": 17,
+        "output_tokens": 69,
+        "cost_usd": 0.0006465,
+        "error": null
+      },
+      {
+        "provider": "ollama",
+        "model": "qwen3.5:4b",
+        "reasoning_effort": "none",
+        "answer": "Rekurencja to metoda programowania, w której funkcja rozwiązuje zadanie poprzez wywołanie samego siebie z mniejszą lub uproszczoną wersją problemu. Proces ten kontynuuje się dopóki nie zostanie osiągnięte stan bazowy, czyli sytuacja, w której funkcja przestaje się wywoływać i zwraca wynik końcowy.",
+        "latency_ms": 1313.9312998391688,
+        "input_tokens": 30,
+        "output_tokens": 84,
+        "cost_usd": 0.0,
+        "error": null
+      }
+    ],
+    [
+      {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "none",
+        "answer": "Rekurencja to sposób rozwiązywania problemu przez sprowadzenie go do mniejszych, podobnych problemów. W programowaniu funkcja rekurencyjna wywołuje samą siebie i musi mieć warunek zakończenia, aby nie działać bez końca.",
+        "latency_ms": 1643.9110999926925,
+        "input_tokens": 24,
+        "output_tokens": 62,
+        "cost_usd": 0.0000334,
+        "error": null
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "low",
+        "answer": "Rekurencja to technika, w której funkcja wywołuje samą siebie w celu rozwiązania określonego problemu. Polega ona na dzieleniu złożonego zadania na mniejsze, analogiczne części, aż do osiągnięcia prostego warunku stopu.",
+        "latency_ms": 2663.3238000795245,
+        "input_tokens": 17,
+        "output_tokens": 55,
+        "cost_usd": 0.0005205,
+        "error": null
+      },
+      {
+        "provider": "ollama",
+        "model": "qwen3.5:4b",
+        "reasoning_effort": "none",
+        "answer": "Rekurencja to metoda programowania, w której funkcja rozwiązuje zadanie poprzez wywołanie samego siebie z mniejszą lub uproszczoną wersją problemu. Proces ten kontynuuje się dopóki nie zostanie osiągnięte stan bazowy, czyli sytuacja, w której funkcja przestaje się wywoływać i zwraca wynik końcowy.",
+        "latency_ms": 1104.6757998410612,
+        "input_tokens": 30,
+        "output_tokens": 84,
+        "cost_usd": 0.0,
+        "error": null
+      }
+    ]
+  ]
+}

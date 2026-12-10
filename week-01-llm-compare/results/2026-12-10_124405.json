@@ -1,0 +1,53 @@
+{
+  "question": "Wyjaśnij w 2 zdaniach, czym jest rekurencja.",
+  "temperature": 0.0,
+  "created_at": "2026-12-10T12:44:05.931826",
+  "rounds": [
+    [
+      {
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "reasoning_effort": "none",
+        "answer": "Rekurencja to sposób rozwiązywania problemu przez sprowadzenie go do mniejszych, podobnych problemów. W programowaniu funkcja rekurencyjna wywołuje samą siebie i musi mieć warunek zakończenia, aby nie działać bez końca.",
+        "latency_ms": 1919.885499868542,
+        "input_tokens": 24,
+        "output_tokens": 62,
+        "cost_usd": 0.0000334,
+        "error": null
+      },
+      {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "reasoning_effort": "low",
+        "answer": "Rekurencja to metoda w programowaniu i matematyce, w której funkcja wywołuje samą siebie do rozwiązania mniejszego fragmentu tego samego problemu. Proces ten powtarza się do momentu osiągnięcia tzw. warunku stopu, który przerywa kolejne wywołania i pozwala uzyskać ostateczny wynik.",
+        "latency_ms": 4286.25090001151,
+        "input_tokens": 17,
+        "output_tokens": 70,
+        "cost_usd": 0.0006554999999999999,
+        "error": null
+      },
+      {
+        "provider": "ollama",
+        "model": "qwen3.5:4b",
+        "reasoning_effort": "none",
+        "answer": "Rekurencja to metoda programowania, w której funkcja rozwiązuje zadanie poprzez wywołanie samego siebie z mniejszą lub uproszczoną wersją problemu. Proces ten kontynuuje się dopóki nie zostanie osiągnięte stan bazowy, czyli sytuacja, w której funkcja przestaje się wywoływać i zwraca wynik końcowy.",
+        "latency_ms": 1149.685800075531,
+        "input_tokens": 30,
+        "output_tokens": 84,
+        "cost_usd": 0.0,
+        "error": null
+      },
+      {
+        "provider": "ollama kolejny model",
+        "model": "qwen3.5:4b",
+        "reasoning_effort": "none",
+        "answer": "Rekurencja to metoda programowania, w której funkcja rozwiązuje zadanie poprzez wywołanie samego siebie z mniejszą lub uproszczoną wersją problemu. Proces ten kontynuuje się dopóki nie zostanie osiągnięte stan bazowy, czyli sytuacja, w której funkcja przestaje się wywoływać i zwraca wynik końcowy.",
+        "latency_ms": 2234.487900044769,
+        "input_tokens": 30,
+        "output_tokens": 84,
+        "cost_usd": 0.0,
+        "error": null
+      }
+    ]
+  ]
+}
