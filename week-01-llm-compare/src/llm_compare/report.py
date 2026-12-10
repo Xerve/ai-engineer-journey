@@ -58,6 +58,12 @@ def answer_preview(result: Result) -> str:
     return text
 
 
+def format_answer_length(text: str | None) -> str:
+    if text is None:
+        return "-"
+    return str(len(text))
+
+
 # ---------- Podsumowanie na dostawcę ----------
 
 
@@ -177,7 +183,7 @@ def print_table(run: ComparisonRun) -> None:
                     format_tokens(result.input_tokens, result.output_tokens),
                     format_cost(result.cost_usd),
                     answer_preview(result),
-                    "123",
+                    format_answer_length(result.answer),
                 ]
             )
 
